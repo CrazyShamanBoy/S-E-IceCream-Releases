@@ -1,7 +1,7 @@
 {
-  "version_code": 10,
-  "version_name": "1.2.3",
-  "apk_url": "https://github.com/CrazyShamanBoy/S-E-IceCream-Releases/releases/download/v1.2.3/S_E_IceCream_v1.2.3.apk",
-  "changelog": "Mercancía simplificada, corrección de ventas, compradores frecuentes e historial de ventas.",
+  "version_code": 11,
+  "version_name": "1.2.4",
+  "apk_url": "https://github.com/CrazyShamanBoy/S-E-IceCream-Releases/releases/download/v1.2.4/S_E_IceCream_v1.2.4.apk",
+  "changelog": "Fondo de paletas restaurado con movimiento continuo.",
   "required": false
 }
